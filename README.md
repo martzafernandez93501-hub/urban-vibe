@@ -54,3 +54,7 @@ Proyecto académico individual.
 ## Derechos
 
 2026 - URBAN VIBE.
+## Identidad de marca
+
+URBAN VIBE es una tienda de moda juvenil que ofrece
+ropa, calzado y accesorios para expresar un estilo propio.
