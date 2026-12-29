@@ -53,3 +53,4 @@ newsletterForm.addEventListener("submit", function(event) {
 
 document.getElementById("year").textContent =
     new Date().getFullYear();
+// Proyecto de tienda de moda juvenil URBAN VIBE
